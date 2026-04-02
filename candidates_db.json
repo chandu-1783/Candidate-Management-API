@@ -1,0 +1,56 @@
+{
+  "c45aae95-d3fe-47c1-954f-84bd1a0a4e24": {
+    "id": "c45aae95-d3fe-47c1-954f-84bd1a0a4e24",
+    "name": "Chandana",
+    "email": "chandana@gmail.com",
+    "skill": "Python",
+    "status": "applied",
+    "created_at": "2026-04-02T10:48:20.033812",
+    "updated_at": "2026-04-02T10:48:20.033812"
+  },
+  "e0129520-3f8c-49d3-9d21-4799a524a26d": {
+    "id": "e0129520-3f8c-49d3-9d21-4799a524a26d",
+    "name": "Meghana",
+    "email": "megh@gmail.com",
+    "skill": "React",
+    "status": "applied",
+    "created_at": "2026-04-02T10:48:33.209857",
+    "updated_at": "2026-04-02T10:48:33.209857"
+  },
+  "3b1de776-228f-474a-a9a6-62d8cdfd3351": {
+    "id": "3b1de776-228f-474a-a9a6-62d8cdfd3351",
+    "name": "Nikshith",
+    "email": "nik@gmail.com",
+    "skill": "Python",
+    "status": "interview",
+    "created_at": "2026-04-02T10:48:48.730214",
+    "updated_at": "2026-04-02T10:48:48.730214"
+  },
+  "3cd34ff0-85c8-49c9-a4f5-ccee1f5f680b": {
+    "id": "3cd34ff0-85c8-49c9-a4f5-ccee1f5f680b",
+    "name": "Dev",
+    "email": "dev@gmail.com",
+    "skill": "Java",
+    "status": "selected",
+    "created_at": "2026-04-02T10:49:16.321054",
+    "updated_at": "2026-04-02T10:49:16.321054"
+  },
+  "9a6f2d20-a1f2-4648-871f-45e6368dc7a5": {
+    "id": "9a6f2d20-a1f2-4648-871f-45e6368dc7a5",
+    "name": "chand",
+    "email": "chand@gmail.com",
+    "skill": "python",
+    "status": "applied",
+    "created_at": "2026-04-02T10:51:45.081602",
+    "updated_at": "2026-04-02T10:51:45.081602"
+  },
+  "bf06393c-a9a4-44e8-ae2a-24997ac02d41": {
+    "id": "bf06393c-a9a4-44e8-ae2a-24997ac02d41",
+    "name": "Nikshith",
+    "email": "nik123@gmail.com",
+    "skill": "React",
+    "status": "rejected",
+    "created_at": "2026-04-02T10:52:47.326196",
+    "updated_at": "2026-04-02T10:52:47.326196"
+  }
+}
